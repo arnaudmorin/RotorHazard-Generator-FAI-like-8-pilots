@@ -1,5 +1,7 @@
 # RotorHazard Generator for 8 Pilots FAI-like Brackets
 
+![RHFest](https://github.com/arnaudmorin/RotorHazard-Generator-FAI-like-8-pilots/actions/workflows/rhfest.yaml/badge.svg)
+
 Heat Generator plugin for 8 pilots FAI-like Single and Double Elimination brackets in RotorHazard.
 
 This plugin provides FAI-like bracket structures for 8 pilots:
