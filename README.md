@@ -1,0 +1,11 @@
+# RotorHazard Generator for 8 Pilots FAI-like Brackets
+
+Heat Generator plugin for 8 pilots FAI-like Single and Double Elimination brackets in RotorHazard.
+
+This plugin provides FAI-like bracket structures for 8 pilots:
+- Single elimination: 4 heats (2 winners bracket races, small final, final)
+- Double elimination: 6 heats (3 winners bracket races, 2 lower bracket races, final)
+
+### Reference
+
+FAI Drone Sport Regulations: https://www.fai.org/sites/default/files/ciam/wcup_drones/sc4_vol_f9_dronesport_24_0.pdf

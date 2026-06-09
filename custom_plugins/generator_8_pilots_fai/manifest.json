@@ -1,0 +1,10 @@
+{
+    "domain": "generator_8_pilots_fai_like",
+    "name": "Heat Generator 8 Pilots FAI-like Brackets",
+    "author": "Arnaud Morin",
+    "license": "MIT",
+    "description": "Generates 8 Pilots FAI-like Single and Double Elimination heats",
+    "documentation_uri": "https://github.com/arnaudmorin/RotorHazard-Generator-FAI-like-8-pilots/",
+    "required_rhapi_version": "1.0",
+    "version": "1.0.0"
+}
