@@ -1,7 +1,7 @@
 [project]
-name = "rh-plugin-template"
-version = "0.1.0"
-description = "Add your description here"
+name = "generator_8_pilots_fai"
+version = "1.0.1"
+description = "FAI like generator for 8 pilots in Rotorhazard"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
